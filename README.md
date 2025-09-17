@@ -1,0 +1,2 @@
+# search_syncer
+基于sqlalchemy，将关系型数据库的数据同步到全文搜索引擎
